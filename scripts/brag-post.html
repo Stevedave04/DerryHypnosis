@@ -1,0 +1,210 @@
+<title>Derry Hypnosis Brag</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+  /* Layout: single 9:16 artboard, vertical stack, committed dark premium look */
+  :root {
+    --ink: #0c1b24;
+    --ink-2: #123040;
+    --mist: #e9f2f3;
+    --mist-dim: #a9c4c9;
+    --gold: #e3b363;
+    --gold-soft: #f0d9ad;
+    --line: rgba(227, 179, 99, 0.28);
+    --card: rgba(255, 255, 255, 0.05);
+    color-scheme: dark;
+    --display: "Fraunces", Georgia, "Times New Roman", serif;
+    --body: "Inter", system-ui, -apple-system, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: #06121a;
+    color: var(--mist);
+    font-family: var(--body);
+    display: flex;
+    justify-content: center;
+    padding: 20px max(16px, env(safe-area-inset-left, 0px)) 24px max(16px, env(safe-area-inset-right, 0px));
+  }
+  .board {
+    width: 100%;
+    max-width: 430px;
+    aspect-ratio: 9 / 16;
+    border-radius: 22px;
+    overflow: hidden;
+    position: relative;
+    background:
+      radial-gradient(120% 70% at 50% -10%, #1c4454 0%, var(--ink) 48%, #06121a 100%);
+    box-shadow: 0 30px 80px rgba(0, 0, 0, 0.5);
+    display: flex;
+    flex-direction: column;
+    container-type: inline-size;
+  }
+  .glow {
+    position: absolute;
+    inset: 0;
+    background:
+      radial-gradient(60% 30% at 50% 8%, rgba(227, 179, 99, 0.16), transparent 70%);
+    pointer-events: none;
+  }
+  .inner {
+    position: relative;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    padding: 7cqw 7cqw 6cqw;
+    gap: 3.4cqw;
+  }
+  .eyebrow {
+    display: flex;
+    align-items: center;
+    gap: 2.5cqw;
+    font-size: 3cqw;
+    letter-spacing: 0.32em;
+    text-transform: uppercase;
+    color: var(--gold);
+    font-weight: 600;
+  }
+  .eyebrow::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: var(--line);
+  }
+  .stars {
+    font-size: 4.6cqw;
+    letter-spacing: 0.15em;
+    color: var(--gold);
+  }
+  .rated {
+    font-size: 3.1cqw;
+    color: var(--mist-dim);
+    letter-spacing: 0.04em;
+    margin-top: 1cqw;
+  }
+  h1 {
+    font-family: var(--display);
+    font-weight: 600;
+    font-size: 11.4cqw;
+    line-height: 1.02;
+    margin: 1cqw 0 0;
+    text-wrap: balance;
+    color: var(--mist);
+  }
+  h1 em {
+    font-style: italic;
+    color: var(--gold-soft);
+  }
+  .sub {
+    font-size: 3.9cqw;
+    line-height: 1.4;
+    color: var(--mist-dim);
+    max-width: 92%;
+  }
+  .sub b { color: var(--mist); font-weight: 600; }
+  .quote {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 4.4cqw;
+    font-family: var(--display);
+    font-size: 3.9cqw;
+    line-height: 1.42;
+    font-style: italic;
+    color: var(--mist);
+  }
+  .quote span {
+    display: block;
+    margin-top: 2.6cqw;
+    font-family: var(--body);
+    font-style: normal;
+    font-size: 2.9cqw;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2cqw;
+  }
+  .chip {
+    font-size: 2.9cqw;
+    padding: 1.8cqw 3.2cqw;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    color: var(--mist);
+    white-space: nowrap;
+  }
+  .spacer { flex: 1; }
+  .cta {
+    border-top: 1px solid var(--line);
+    padding-top: 4.4cqw;
+    display: flex;
+    flex-direction: column;
+    gap: 2.6cqw;
+  }
+  .cta .book {
+    font-family: var(--display);
+    font-size: 5.6cqw;
+    color: var(--gold-soft);
+    line-height: 1.1;
+  }
+  .meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 3cqw;
+    font-size: 3cqw;
+    color: var(--mist-dim);
+    line-height: 1.4;
+  }
+  .meta .site { color: var(--mist); font-weight: 600; letter-spacing: 0.02em; }
+  .brand { text-align: right; }
+  .brand .name { color: var(--gold); font-weight: 600; letter-spacing: 0.04em; }
+</style>
+
+<div class="board">
+  <div class="glow"></div>
+  <div class="inner">
+    <div class="eyebrow">Derry / Londonderry</div>
+
+    <div>
+      <div class="stars" aria-label="Five star rated">★★★★★</div>
+      <div class="rated">Five-star rated on Google and Facebook</div>
+    </div>
+
+    <h1>One session can <em>change everything</em>.</h1>
+
+    <p class="sub">Clinical hypnotherapy with <b>Tracey McGill</b> at the Centre of Wellbeing. Smokers of 30 and 40 years walk out as non-smokers. Clients call it life-changing.</p>
+
+    <div class="quote">
+      "I had smoked on and off for over 30 years. Tracey hypnotised me seven months ago and I haven't smoked since. There's no effort. What you do is life-changing."
+      <span>Terri H. · Derry</span>
+    </div>
+
+    <div class="chips">
+      <span class="chip">Quit Smoking</span>
+      <span class="chip">Weight Loss</span>
+      <span class="chip">Anxiety &amp; Stress</span>
+      <span class="chip">Deep Sleep</span>
+      <span class="chip">Phobias</span>
+      <span class="chip">IBS</span>
+    </div>
+
+    <div class="spacer"></div>
+
+    <div class="cta">
+      <div class="book">Book your free discovery call.</div>
+      <div class="meta">
+        <div>
+          <div class="site">derryhypnosis.co.uk</div>
+          <div>2-4 Foyle Rd, Centre of Wellbeing</div>
+        </div>
+        <div class="brand">
+          <div class="name">Derry Hypnosis</div>
+          <div>Tracey McGill</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
