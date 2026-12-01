@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Derry Hypnosis Brag Video</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,600&family=Inter:wght@400;500;600&display=swap">
+<style>
+  :root {
+    --ink: #0c1b24;
+    --mist: #e9f2f3;
+    --mist-dim: #a9c4c9;
+    --gold: #e3b363;
+    --gold-soft: #f0d9ad;
+    --line: rgba(227, 179, 99, 0.3);
+    --card: rgba(255, 255, 255, 0.05);
+    --display: "Fraunces", Georgia, serif;
+    --body: "Inter", system-ui, sans-serif;
+  }
+  * { box-sizing: border-box; margin: 0; }
+  html, body { width: 1080px; height: 1350px; overflow: hidden; }
+  body {
+    background: radial-gradient(120% 70% at 50% -8%, #1c4454 0%, var(--ink) 46%, #06121a 100%);
+    color: var(--mist);
+    font-family: var(--body);
+  }
+  .glow {
+    position: absolute; inset: 0;
+    background: radial-gradient(55% 28% at 50% 10%, rgba(227,179,99,0.18), transparent 70%);
+  }
+  .stage {
+    position: relative;
+    width: 100%; height: 100%;
+    padding: 84px 90px 84px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+  }
+  .eyebrow {
+    display: flex; align-items: center; gap: 24px;
+    font-size: 30px; letter-spacing: 0.34em; text-transform: uppercase;
+    color: var(--gold); font-weight: 600;
+    opacity: 0; animation: rise 0.8s ease forwards 0.2s;
+  }
+  .eyebrow::after { content: ""; flex: 1; height: 1px; background: var(--line); }
+
+  .stars { font-size: 56px; letter-spacing: 0.16em; color: var(--gold);
+    opacity: 0; animation: pop 0.7s cubic-bezier(.2,.9,.3,1.3) forwards 0.7s; }
+  .rated { font-size: 32px; color: var(--mist-dim); margin-top: 12px;
+    opacity: 0; animation: rise 0.7s ease forwards 1.0s; }
+
+  h1 {
+    font-family: var(--display); font-weight: 600; font-size: 92px; line-height: 1.0;
+    margin-top: 4px; max-width: 14ch;
+  }
+  h1 .w { display: inline-block; opacity: 0; transform: translateY(26px); }
+  h1 em { font-style: italic; color: var(--gold-soft); }
+
+  .quote {
+    background: var(--card); border: 1px solid var(--line); border-radius: 20px;
+    padding: 38px; font-family: var(--display); font-style: italic;
+    font-size: 37px; line-height: 1.4;
+    opacity: 0; transform: translateY(30px);
+    animation: rise 0.9s ease forwards 4.2s;
+  }
+  .quote span {
+    display: block; margin-top: 26px; font-family: var(--body); font-style: normal;
+    font-size: 28px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--gold);
+  }
+
+  .chips { display: flex; flex-wrap: wrap; gap: 18px; }
+  .chip {
+    font-size: 30px; padding: 16px 30px; border: 1px solid var(--line);
+    border-radius: 999px; color: var(--mist);
+    opacity: 0; transform: translateY(18px) scale(0.96);
+    animation: pop 0.6s cubic-bezier(.2,.9,.3,1.25) forwards;
+  }
+  .chip:nth-child(1){ animation-delay: 6.3s; }
+  .chip:nth-child(2){ animation-delay: 6.45s; }
+  .chip:nth-child(3){ animation-delay: 6.6s; }
+  .chip:nth-child(4){ animation-delay: 6.75s; }
+  .chip:nth-child(5){ animation-delay: 6.9s; }
+  .chip:nth-child(6){ animation-delay: 7.05s; }
+
+  .spacer { flex: 1; }
+
+  .cta { border-top: 1px solid var(--line); padding-top: 34px;
+    display: flex; flex-direction: column; gap: 22px;
+    opacity: 0; transform: translateY(26px);
+    animation: rise 0.9s ease forwards 8.3s; }
+  .book { font-family: var(--display); font-size: 58px; color: var(--gold-soft); line-height: 1.08; }
+  .meta { display: flex; justify-content: space-between; align-items: flex-end;
+    font-size: 30px; color: var(--mist-dim); line-height: 1.4; }
+  .meta .site { color: var(--mist); font-weight: 600; font-size: 34px; }
+  .brand { text-align: right; }
+  .brand .name { color: var(--gold); font-weight: 600; }
+
+  @keyframes rise { from { opacity: 0; transform: translateY(26px); } to { opacity: 1; transform: translateY(0); } }
+  @keyframes pop { from { opacity: 0; transform: translateY(16px) scale(0.96); } to { opacity: 1; transform: translateY(0) scale(1); } }
+  @keyframes word { to { opacity: 1; transform: translateY(0); } }
+</style>
+</head>
+<body>
+  <div class="glow"></div>
+  <div class="stage">
+    <div class="eyebrow">Derry / Londonderry</div>
+    <div>
+      <div class="stars">★★★★★</div>
+      <div class="rated">Five-star rated on Google and Facebook</div>
+    </div>
+    <h1 id="headline"></h1>
+    <div class="quote">
+      "I had smoked on and off for over 30 years. Tracey hypnotised me seven months ago and I haven't smoked since. There's no effort. What you do is life-changing."
+      <span>Terri H. · Derry</span>
+    </div>
+    <div class="chips">
+      <span class="chip">Quit Smoking</span>
+      <span class="chip">Weight Loss</span>
+      <span class="chip">Anxiety &amp; Stress</span>
+      <span class="chip">Deep Sleep</span>
+      <span class="chip">Phobias</span>
+      <span class="chip">IBS</span>
+    </div>
+    <div class="spacer"></div>
+    <div class="cta">
+      <div class="book">Book your free discovery call.</div>
+      <div class="meta">
+        <div>
+          <div class="site">derryhypnosis.co.uk</div>
+          <div style="margin-top:6px">2-4 Foyle Rd, Centre of Wellbeing</div>
+        </div>
+        <div class="brand">
+          <div class="name">Derry Hypnosis</div>
+          <div style="margin-top:6px">Tracey McGill</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script>
+    // Animate the headline word by word.
+    const words = ["One", "session", "can", "<em>change</em>", "<em>everything.</em>"];
+    const h = document.getElementById("headline");
+    h.innerHTML = words.map((w, i) =>
+      `<span class="w" style="animation: word 0.55s ease forwards ${1.4 + i * 0.22}s">${w}</span>`
+    ).join(" ");
+  </script>
+</body>
+</html>
